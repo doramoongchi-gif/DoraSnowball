@@ -1,6 +1,6 @@
 {
   "latestVersionName": "1.0.82",
-  "latestVersionCode": 120,
+  "latestVersionCode": 121,
   "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.82.apk",
   "isForceUpdate": false,
   "updateMessage": "v1.0.82: 당일 0개 거래 재등록 시 수량 산정 로직 정밀 수정, 전체 팝업 Material 3 스프링 물리 탄성 애니메이션(AnimatedDialogSurface) 전수 적용 및 디자인/인터랙션 고도화"
