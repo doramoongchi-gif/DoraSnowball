@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.83",
-  "latestVersionCode": 122,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.83.apk",
+  "latestVersionName": "1.0.84",
+  "latestVersionCode": 123,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.84.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.83: 자동 토스 거래등록 시점 30분 단축 및 알림 메뉴 개편, 거래 등록 팝업 디자인 고급화 및 입력 폼 3행 구조 개선"
+  "updateMessage": "v1.0.84: 카드 앞면 목표수익률 수정 기능, 거래등록 팝업 일자/종가 1행 분리, 자동 거래예약 Job was cancelled 오류 해결, 싸락눈 락업 보존금 표시 및 자동거래 수익실현 축하카드 자동 팝업 추가"
 }
