@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.86",
-  "latestVersionCode": 125,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.86.apk",
+  "latestVersionName": "1.0.87",
+  "latestVersionCode": 126,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.87.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.86: 투자 가능 ETF 8대 메이저 종목 재편, 새 카드 생성 화면 UI 고도화, 5대 투자 분석/시뮬레이션 가젯(RSI 신호등, 자산 비중 도넛 차트, 장기 복리 미래 곡선, 티어 D-Day, 자금 배분 계산기) 전면 도입"
+  "updateMessage": "v1.0.87: 리포트 수익 분석 개선, 장기 자산 예측 표시 및 승급 예상 기간 신뢰도 개선, 금액과 팝업 가독성 개선"
 }
