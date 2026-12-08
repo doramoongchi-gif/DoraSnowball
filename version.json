@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.88",
-  "latestVersionCode": 127,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.88.apk",
+  "latestVersionName": "1.0.89",
+  "latestVersionCode": 128,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.89.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.88: 리포트·시뮬레이션·더보기 탭 디자인 시스템 단일화(모던 대시보드 룩), 탭 간 애니메이션 및 폰트 가독성 고도화, 카드 탭 상단 버튼 정렬 최적화"
+  "updateMessage": "v1.0.89: 자동 거래 기록·Drive 백업 안정성 및 리포트 가독성 개선"
 }
