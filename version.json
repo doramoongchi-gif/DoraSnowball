@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.89",
-  "latestVersionCode": 128,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.89.apk",
+  "latestVersionName": "1.0.90",
+  "latestVersionCode": 129,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.90.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.89: 자동 거래 기록·Drive 백업 안정성 및 리포트 가독성 개선"
+  "updateMessage": "v1.0.90: 미국 정규장 확정 종가 연동 및 자동 거래 등록 가격 보정 강화"
 }
