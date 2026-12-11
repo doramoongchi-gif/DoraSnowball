@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.90",
-  "latestVersionCode": 129,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.90.apk",
+  "latestVersionName": "1.0.91",
+  "latestVersionCode": 130,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.91.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.90: 미국 정규장 확정 종가 연동 및 자동 거래 등록 가격 보정 강화"
+  "updateMessage": "v1.0.91: 미국 정규장 개장 전 자동 거래예약 중복 필터링 및 다중 주문 실행 안정성 강화"
 }
