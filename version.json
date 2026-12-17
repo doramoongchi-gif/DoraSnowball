@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.92",
-  "latestVersionCode": 131,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.92.apk",
+  "latestVersionName": "1.0.93",
+  "latestVersionCode": 132,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.93.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.92: 핵심 금융 계산·실거래 안정화, 거래 등록/리포트/절세/시뮬레이션 고도화 및 안전장치 강화"
+  "updateMessage": "v1.0.93: 거래 자동 메모 6종 통일, 카드 상단 반응형 더보기 메뉴 및 홈 이미지 캐시 자동 정리"
 }
