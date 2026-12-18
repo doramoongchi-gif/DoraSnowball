@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.93",
-  "latestVersionCode": 132,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.93.apk",
+  "latestVersionName": "1.0.94",
+  "latestVersionCode": 133,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.94.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.93: 거래 자동 메모 6종 통일, 카드 상단 반응형 더보기 메뉴 및 홈 이미지 캐시 자동 정리"
+  "updateMessage": "v1.0.94: 눈사람 저금통·비동기 리밸런싱 허브, 전략 2단계 통합 및 축하카드 공유 버그 수정"
 }
