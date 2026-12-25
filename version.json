@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.95",
-  "latestVersionCode": 134,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.95.apk",
+  "latestVersionName": "1.0.96",
+  "latestVersionCode": 135,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.96.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.95: 종목 리밸런싱 가독성·가이드 개선, 시뮬레이션 최적화 고속화 및 신규 기능(한방주문·예상체결·폭락버팀력)"
+  "updateMessage": "v1.0.96: GoogleSignIn API 현대화, 보안 캡처 토글·잠금 유예시간, 양도세 CSV 내보내기 및 세전/세후 리포트 개선"
 }
