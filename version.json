@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "1.0.96",
+  "latestVersionName": "2.0.0",
   "latestVersionCode": 135,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v1.0.96.apk",
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.0.apk",
   "isForceUpdate": false,
-  "updateMessage": "v1.0.96: GoogleSignIn API 현대화, 보안 캡처 토글·잠금 유예시간, 양도세 CSV 내보내기 및 세전/세후 리포트 개선"
+  "updateMessage": "v2.0.0: 2주 장기 전략 '만년설' 출시, 데일리 체크리스트·더보기 고도화, 동종목 충돌 조율 및 리포트/UI 개선"
 }
