@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "2.0.1",
-  "latestVersionCode": 137,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.1.apk",
+  "latestVersionName": "2.0.2",
+  "latestVersionCode": 138,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.2.apk",
   "isForceUpdate": false,
-  "updateMessage": "v2.0.1: 버그 수정 및 시스템 안정화"
+  "updateMessage": "v2.0.2: 함박눈 2.0(20일선 감속·무릎반등·탄력탈출)·전용 시드 수혈 배너/알림, 만년설 LOC 단일 모드·자금 운용 명칭 변경 및 자동 거래등록 안정화"
 }
