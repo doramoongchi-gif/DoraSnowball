@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "2.0.2",
-  "latestVersionCode": 138,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.2.apk",
+  "latestVersionName": "2.0.3",
+  "latestVersionCode": 139,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.3.apk",
   "isForceUpdate": false,
-  "updateMessage": "v2.0.2: 함박눈 2.0(20일선 감속·무릎반등·탄력탈출)·전용 시드 수혈 배너/알림, 만년설 LOC 단일 모드·자금 운용 명칭 변경 및 자동 거래등록 안정화"
+  "updateMessage": "v2.0.3: 투자 가능 ETF 10종 개편, 전략·ETF·시드 맞춤 추천 및 3전략/추천 ETF 일괄 비교, 시뮬레이션 통장저축율 0% 기본·최적화 고정"
 }
