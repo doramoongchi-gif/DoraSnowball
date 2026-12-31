@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "2.0.3",
-  "latestVersionCode": 139,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.3.apk",
+  "latestVersionName": "2.0.4",
+  "latestVersionCode": 140,
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.4.apk",
   "isForceUpdate": false,
-  "updateMessage": "v2.0.3: 투자 가능 ETF 10종 개편, 전략·ETF·시드 맞춤 추천 및 3전략/추천 ETF 일괄 비교, 시뮬레이션 통장저축율 0% 기본·최적화 고정"
+  "updateMessage": "v2.0.4: 맞춤 추천·3전략/전체 ETF 비교 실측 최적화 일원화, 초보자 프리셋·용어 사전·원화 환산·스토리 요약·고변동 경고 및 카드 만들기 → 시뮬레이션 미리보기 추가"
 }
