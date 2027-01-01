@@ -1,7 +1,7 @@
 {
-  "latestVersionName": "2.0.4",
+  "latestVersionName": "2.0.5",
   "latestVersionCode": 140,
-  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.4.apk",
+  "updateUrl": "https://raw.githubusercontent.com/doramoongchi-gif/DoraSnowball/main/release/doraSnowBall_v2.0.5.apk",
   "isForceUpdate": false,
-  "updateMessage": "v2.0.4: 맞춤 추천·3전략/전체 ETF 비교 실측 최적화 일원화, 초보자 프리셋·용어 사전·원화 환산·스토리 요약·고변동 경고 및 카드 만들기 → 시뮬레이션 미리보기 추가"
+  "updateMessage": "v2.0.5: 토스증권 기준 해외주식 양도세 정밀 정산 엔진(결제일 환율·원화 이동평균·공식 ECOS 매매기준율 연동), 연도별 토스 확정손익 보정(Anchor), 매도 건별 원화 명세(UI/CSV) 및 환차익 함정 차단 절세 매도 적용"
 }
